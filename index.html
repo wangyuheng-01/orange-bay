@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-CN" data-version="V0.1.0">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#102e35">
+<title>橘子海湾 · 一缆双舟 V0.1.0</title>
+<style>
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  body { margin:0; background:#081f29;
+    color:#ffefc7; font: bold 19px "Microsoft YaHei",sans-serif; overflow:hidden;
+    user-select:none; -webkit-user-select:none; touch-action:none; }
+  main { height:100vh; height:100dvh; display:grid; place-items:center; }
+  canvas { width:min(100vw,177.77778vh); width:min(100vw,177.77778dvh);
+    aspect-ratio:16/9; height:auto; display:block; outline:none; touch-action:none;
+    box-shadow:0 0 65px #04151e; }
+  #load { position:absolute; text-align:center; pointer-events:none; color:#f8de9b; font-size:clamp(22px,4vw,46px); letter-spacing:.13em }
+  #load::before { content:"";display:block;margin:0 auto 22px;background:#ffbf5e;width:44px;height:44px;
+    clip-path:polygon(50% 0,61% 38%,100% 50%,61% 62%,50% 100%,39% 62%,0 50%,39% 38%);animation:compass 2.8s infinite ease-in-out}
+  @keyframes compass { 50%,100%{transform:rotate(180deg)} }
+  @media(prefers-reduced-motion: reduce){#load::before{animation:none}}
+  #load span { display:block; margin-top:12px; font-size:14px; opacity:.8 }
+  #retry { pointer-events:auto; margin-top:16px; padding:9px 24px; cursor:pointer;
+    color:#064647; background:#ffe49d; border:2px solid #fff3d0; clip-path:polygon(5% 0,95% 0,100% 50%,95% 100%,5% 100%,0 50%); font:bold 20px "Microsoft YaHei",sans-serif; }
+  #turn { display:none; }
+  @media (orientation:portrait) {
+    #turn { display:block; position:absolute; top:10%; width:100%; text-align:center; font-size:16px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <canvas id="bay" width="1600" height="900" tabindex="0" aria-label="橘子海湾。破潮，回车选武器，发育四分半后挑战锚钳将军。方向键或 WASD 移动，J 或鼠标左键攻击，右键或 K 特攻，空格身法，R 主动技，Tab 战报，Esc 暂停。"></canvas>
+  <div id="load" role="status">橘子海湾<span id="status">正在扬帆出海…</span><button id="retry" hidden>重新加载</button></div>
+  <div id="turn">横过屏幕，海湾看得更清楚</div>
+</main>
+<script src="game/random.js"></script>
+<script src="game/profile.js"></script>
+<script src="game/balance.js"></script>
+<script src="game/feel.js"></script>
+<script src="game/controls.js"></script>
+<script src="game/deck.js"></script>
+<script src="game/builds.js"></script>
+<script src="game/styles.js"></script>
+<script src="game/threat.js"></script>
+<script src="game/reef.js"></script>
+<script src="game/draft.js"></script>
+<script src="game/front.js"></script>
+<script src="game/outposts.js"></script>
+<script src="game/awareness.js"></script>
+<script src="game/hunt.js"></script>
+<script src="game/omens.js"></script>
+<script src="game/encounters.js"></script>
+<script src="game/pace.js"></script>
+<script src="game/regions.js"></script>
+<script src="game/captains.js"></script>
+<script src="game/voyage.js"></script>
+<script src="game/shell.js"></script>
+<script src="game/bell.js"></script>
+<script src="game/breaker.js"></script>
+<script src="game/trial.js"></script>
+<script src="game/crossing.js"></script>
+<script src="game/dens.js"></script>
+<script src="game/ventures.js"></script>
+<script src="game/letter.js"></script>
+<script src="game/explore.js"></script>
+<script src="game/harbor.js"></script>
+<script src="game/survey.js"></script>
+<script src="game/traces.js"></script>
+<script src="game/intel.js"></script>
+<script src="game/maple.js"></script>
+<script src="game/maple-fx.js"></script>
+<script src="game/bite.js"></script>
+<script src="game/bite-fx.js"></script>
+<script src="game/tides.js"></script>
+<script src="game/roam.js"></script>
+<script src="game/sim.js"></script>
+<script src="game/sfx.js"></script>
+<script src="game/mesh.js"></script>
+<script src="game/materials.js"></script>
+<script src="game/model.js"></script>
+<script src="game/otter3d.js"></script>
+<script src="game/arms3d.js"></script>
+<script src="game/rig.js"></script>
+<script src="game/omen-fx.js"></script>
+<script src="game/event-fx.js"></script>
+<script src="game/style-fx.js"></script>
+<script src="game/hunt-fx.js"></script>
+<script src="game/front-fx.js"></script>
+<script src="game/region-fx.js"></script>
+<script src="game/captain-fx.js"></script>
+<script src="game/chain-fx.js"></script>
+<script src="game/focus.js"></script>
+<script src="game/paint.js"></script>
+<script src="game/secret-fx.js"></script>
+<script src="game/shell-fx.js"></script>
+<script src="game/beasts.js"></script>
+<script src="game/lords.js"></script>
+<script src="game/crests.js"></script>
+<script src="game/landmarks.js"></script>
+<script src="game/gear.js"></script>
+<script src="game/scenery.js"></script>
+<script src="game/stage.js"></script>
+<script src="game/skills-fx.js"></script>
+<script src="game/studio.js"></script>
+<script src="game/atlas.js"></script>
+<script src="game/instruments.js"></script>
+<script src="game/screens.js"></script>
+<script src="game/den-fx.js"></script>
+<script src="game/venture-fx.js"></script>
+<script src="game/letter-fx.js"></script>
+<script src="game/explore-fx.js"></script>
+<script src="game/chart.js"></script>
+<script src="game/journal.js"></script>
+<script src="game/port.js"></script>
+<script src="game/ui.js"></script>
+<script src="game/cove.js"></script>
+<script src="game/passage.js"></script>
+<script src="game/breaker-fx.js"></script>
+<script src="game/bell-fx.js"></script>
+<script src="game/duel-ui.js"></script>
+<script>window.BAY_CROSSING=!new URLSearchParams(location.search).has('classic');window.BAY_SURVEY=window.BAY_CROSSING</script>
+<script src="game/intel-fx.js"></script>
+<script src="game/tide-fx.js"></script>
+<script src="game/folio.js"></script>
+<script src="game/prologue.js"></script>
+<script src="game/curtain.js"></script>
+<script src="game/main.js"></script>
+</body>
+</html>

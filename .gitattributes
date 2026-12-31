@@ -1,0 +1,5 @@
+* text=auto eol=lf
+# Offline pack embeds the exact historical JS bytes, including original line endings.
+*.js -text
+*.cjs -text
+*.png binary

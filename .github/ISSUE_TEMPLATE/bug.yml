@@ -1,0 +1,22 @@
+name: 报告问题
+description: 哪一步出了问题，原本以为会发生什么？
+title: "[问题] "
+body:
+  - type: input
+    id: environment
+    attributes:
+      label: 游戏版本、设备、浏览器和操作方式
+      placeholder: 例如 V0.1.0，Windows，Chrome，键鼠，在线版
+  - type: textarea
+    id: steps
+    attributes:
+      label: 出现问题之前做了什么？
+      description: 地图、武器或触发顺序都可以帮助复现。无需上传存档或私人信息。
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 原本预期和实际结果
+    validations:
+      required: true

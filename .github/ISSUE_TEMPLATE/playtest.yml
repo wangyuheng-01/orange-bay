@@ -1,0 +1,20 @@
+name: 试玩感受
+description: 想听听你在哪儿停下来，又是为什么
+title: "[试玩] "
+body:
+  - type: input
+    id: context
+    attributes:
+      label: 版本、地图和武器
+      placeholder: 例如 V0.1.0 枫灯汊，贝壳重锤
+  - type: textarea
+    id: moment
+    attributes:
+      label: 说说你记得最清楚的一刻
+      description: 当时看见了什么，接着做了什么？请勿公开存档或个人资料。
+    validations:
+      required: true
+  - type: textarea
+    id: next
+    attributes:
+      label: 回到港口后还想再出海吗？为什么？
