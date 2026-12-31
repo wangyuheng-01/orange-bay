@@ -4,7 +4,7 @@
 
 > 我替港里的船长画海图。十二座灯塔，我挨个儿都去过。卖鱼的婆婆却把橘子往图角一压，问我上回去的时候，潮退到底了没有。
 
-[试玩下载](https://github.com/wangyuheng-01/orange-bay/releases)　·　[写一段试玩感受](https://github.com/wangyuheng-01/orange-bay/issues/new?template=playtest.yml)　·　[报告问题](https://github.com/wangyuheng-01/orange-bay/issues/new?template=bug.yml)
+**[直接在线玩](https://wangyuheng-01.github.io/orange-bay/)**　·　[下载离线 HTML](https://github.com/wangyuheng-01/orange-bay/releases/download/v0.1.0/OrangeBay-v0.1.0.html)　·　[版本记录与校验值](https://github.com/wangyuheng-01/orange-bay/releases/tag/v0.1.0)　·　[写一段试玩感受](https://github.com/wangyuheng-01/orange-bay/issues/new?template=playtest.yml)　·　[报告问题](https://github.com/wangyuheng-01/orange-bay/issues/new?template=bug.yml)
 
 ![海獭带上贝壳重锤，从码头启程](media/title.png)
 
@@ -20,7 +20,7 @@
 
 ## 开始游玩
 
-从 Releases 下载独立 HTML 后用 Chrome 打开即可离线玩。也可以在本页通过 Code → Download ZIP 获取源码，完整解压后打开根目录的 `index.html`。请保持 game 文件夹与它在一起。首次加载包含多张图集，需要一些时间。
+网页版首次打开需要加载图集，可能要等几十秒。网络不稳定时，可以下载上方独立 HTML，用 Chrome 打开离线玩。也可以在本页通过 Code → Download ZIP 获取源码，完整解压后打开根目录的 `index.html`。请保持 game 文件夹与它在一起。
 
 | 想做什么 | 按键 |
 | --- | --- |
